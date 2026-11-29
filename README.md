@@ -8,7 +8,7 @@
 
 [مشاهدهٔ نوت‌بوک اجراشده](bank_irrbb_stress_lab.ipynb)
 
-![مقایسهٔ تغییر ارزش اقتصادی و درآمد خالص بهره قبل و بعد از کوتاه‌کردن سررسید اوراق](assets/scenario_results.png)
+![مقایسهٔ تغییر ارزش اقتصادی و درآمد خالص بهره قبل و بعد از کوتاه‌کردن سررسید اوراق](assets/scenario_results.svg)
 
 ### نتایج
 
@@ -70,7 +70,7 @@ value and first-year net interest income.
 
 [Open the executed notebook](bank_irrbb_stress_lab.ipynb)
 
-[View the scenario comparison chart](assets/scenario_results.png)
+[View the scenario comparison chart](assets/scenario_results.svg)
 
 ### Findings
 
